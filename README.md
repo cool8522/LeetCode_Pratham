@@ -48,5 +48,10 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
+| [0374-guess-number-higher-or-lower](https://github.com/cool8522/LeetCode_Pratham/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/cool8522/LeetCode_Pratham/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
