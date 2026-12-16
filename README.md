@@ -7,6 +7,7 @@ LeetCode - https://leetcode.com/u/cool852/
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/cool8522/LeetCode_Pratham/tree/master/0169-majority-element) |
 | [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/cool8522/LeetCode_Pratham/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -46,5 +47,6 @@ LeetCode - https://leetcode.com/u/cool852/
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
