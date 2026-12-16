@@ -36,6 +36,7 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/cool8522/LeetCode_Pratham/tree/master/0007-reverse-integer) |
+| [0441-arranging-coins](https://github.com/cool8522/LeetCode_Pratham/tree/master/0441-arranging-coins) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,6 +50,7 @@ LeetCode - https://leetcode.com/u/cool852/
 | ------- |
 | [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
 | [0374-guess-number-higher-or-lower](https://github.com/cool8522/LeetCode_Pratham/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/cool8522/LeetCode_Pratham/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
 ## Interactive
 |  |
