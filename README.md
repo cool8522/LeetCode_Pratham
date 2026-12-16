@@ -8,6 +8,7 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/cool8522/LeetCode_Pratham/tree/master/0169-majority-element) |
+| [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/cool8522/LeetCode_Pratham/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/cool8522/LeetCode_Pratham/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -42,4 +43,8 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/cool8522/LeetCode_Pratham/tree/master/2149-rearrange-array-elements-by-sign) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
