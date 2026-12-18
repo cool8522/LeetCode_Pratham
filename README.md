@@ -7,6 +7,7 @@ LeetCode - https://leetcode.com/u/cool852/
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/cool8522/LeetCode_Pratham/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/cool8522/LeetCode_Pratham/tree/master/0169-majority-element) |
 | [0704-binary-search](https://github.com/cool8522/LeetCode_Pratham/tree/master/0704-binary-search) |
@@ -49,6 +50,7 @@ LeetCode - https://leetcode.com/u/cool852/
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/cool8522/LeetCode_Pratham/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
 | [0367-valid-perfect-square](https://github.com/cool8522/LeetCode_Pratham/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/cool8522/LeetCode_Pratham/tree/master/0374-guess-number-higher-or-lower) |
