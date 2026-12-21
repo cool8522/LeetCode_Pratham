@@ -40,6 +40,7 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/cool8522/LeetCode_Pratham/tree/master/0007-reverse-integer) |
+| [0069-sqrtx](https://github.com/cool8522/LeetCode_Pratham/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/cool8522/LeetCode_Pratham/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/cool8522/LeetCode_Pratham/tree/master/0441-arranging-coins) |
 ## Two Pointers
@@ -55,6 +56,7 @@ LeetCode - https://leetcode.com/u/cool852/
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/cool8522/LeetCode_Pratham/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/cool8522/LeetCode_Pratham/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/cool8522/LeetCode_Pratham/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/cool8522/LeetCode_Pratham/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/cool8522/LeetCode_Pratham/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0367-valid-perfect-square](https://github.com/cool8522/LeetCode_Pratham/tree/master/0367-valid-perfect-square) |
@@ -66,4 +68,8 @@ LeetCode - https://leetcode.com/u/cool852/
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/cool8522/LeetCode_Pratham/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/cool8522/LeetCode_Pratham/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
